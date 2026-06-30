@@ -58,6 +58,10 @@ To verify both states render correctly:
    Healthy Test,https://example.com,30,GET,200-299,8000,,true
    Broken Test,https://thisurlwillnotresolve.invalid,30,GET,200-299,8000,,true
    ```
+
+- **Sample CSV File:**  
+  https://drive.google.com/file/d/1fRdB4PSFurACGAEdrUHa_o-h4ij36gtA/view?usp=sharing
+
    (The template file already ships with both of these rows pre-filled — you
    can just upload `backend/templates/monitors_template.csv` as-is for the
    fastest path to verifying this.)

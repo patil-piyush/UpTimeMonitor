@@ -9,6 +9,11 @@
 - No other AI tools were used for this assignment — the full build, including
   this log, came out of one continuous Claude session.
 
+## Chat Reference
+
+**Claude Chat:**  
+https://claude.ai/share/094c8cd9-2fcc-4fa4-b1bb-cb0ee116fc45
+
 ---
 
 ## The prompts that shipped it
