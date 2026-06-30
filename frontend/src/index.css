@@ -1,0 +1,79 @@
+:root {
+  --bg: #0c0f0d;
+  --bg-raised: #141815;
+  --bg-inset: #090b0a;
+  --border: #232a25;
+  --border-bright: #36433a;
+  --text: #e6ece7;
+  --text-dim: #8a958d;
+  --text-faint: #5b665e;
+
+  --up: #5fe39c;
+  --up-dim: #1d3a2a;
+  --down: #ff6b5e;
+  --down-dim: #3a201d;
+  --pending: #e3c95f;
+  --pending-dim: #3a341d;
+
+  --accent: #5fe39c;
+
+  --font-display: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius: 3px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--up);
+  outline-offset: 2px;
+}
+
+input {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--up-dim);
+  color: var(--up);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

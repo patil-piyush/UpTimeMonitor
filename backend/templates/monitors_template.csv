@@ -1,0 +1,5 @@
+name,url,interval_seconds,method,expected_status_codes,timeout_ms,headers,is_active
+Example Domain,https://example.com,60,GET,200-299,8000,,true
+Broken Test URL,https://thisurlwillnotresolve.invalid,60,GET,200-299,8000,,true
+Google,https://www.google.com,60,GET,200-299,8000,,true
+JSONPlaceholder API,https://jsonplaceholder.typicode.com/posts/1,120,GET,"200,201",8000,"{""Accept"":""application/json""}",true

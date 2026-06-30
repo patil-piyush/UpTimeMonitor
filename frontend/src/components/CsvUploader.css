@@ -1,0 +1,108 @@
+.csv-uploader {
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.csv-uploader__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.csv-uploader__header h3 {
+  margin: 0;
+  font-size: 14px;
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-dim);
+}
+
+.csv-uploader__hint {
+  color: var(--text-dim);
+  font-size: 13px;
+  margin: 8px 0 14px;
+  max-width: 60ch;
+}
+
+.csv-uploader__dropzone {
+  margin-top: 14px;
+  border: 1px dashed var(--border-bright);
+  border-radius: var(--radius);
+  padding: 28px;
+  text-align: center;
+  color: var(--text-dim);
+  font-size: 13px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.csv-uploader__dropzone:hover {
+  border-color: var(--up);
+  color: var(--text);
+}
+
+.csv-uploader__error {
+  margin-top: 14px;
+  color: var(--down);
+  font-size: 13px;
+  font-family: var(--font-mono);
+}
+
+.csv-uploader__result {
+  margin-top: 16px;
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+}
+
+.csv-uploader__summary {
+  display: flex;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.csv-uploader__summary-item--ok {
+  color: var(--up);
+}
+.csv-uploader__summary-item--bad {
+  color: var(--down);
+}
+
+.csv-uploader__rejected {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.csv-uploader__rejected li {
+  font-size: 12px;
+  font-family: var(--font-mono);
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  color: var(--text-dim);
+  background: var(--bg-inset);
+  padding: 6px 8px;
+  border-radius: var(--radius);
+}
+
+.csv-uploader__row-num {
+  color: var(--pending);
+}
+.csv-uploader__row-url {
+  color: var(--text);
+}
+.csv-uploader__row-reason {
+  color: var(--down);
+}
